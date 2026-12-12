@@ -1,0 +1,2 @@
+﻿title,url,what,rows
+"Georisques IREP - registre des emissions polluantes, yearly open-data archives 2003-2025 (files Prod_dechets_dangereux.csv / Prod_dechets_non_dangereux.csv)",https://files.georisques.fr/irep/<year>.zip,"France: waste produced per establishment, year, six-digit EWC code and treatment operation (tonnes). Continental France Sarreguemines (id 0006201117) 2003-2025 except 2020; Clairoix (id 0005101041) 2004-2009. Hazardous every year; non-hazardous only 2008-2015 and 2021-2025.",410
