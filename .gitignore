@@ -1,0 +1,9 @@
+plant_data/
+# outputs contain study-plant values
+model/*.csv
+model/*.png
+model/*.pkl
+eia/*.csv
+data_catalog/summary_counts.csv
+__pycache__/
+.DS_Store
